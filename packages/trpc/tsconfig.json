@@ -1,0 +1,9 @@
+// apps/fm-api/ts.json
+{
+  "extends": "@fm-apps/toolkit/tsconfig.node",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"]
+}

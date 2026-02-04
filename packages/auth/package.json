@@ -1,0 +1,26 @@
+{
+  "name": "@fm-apps/auth",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist && rm -rf node_modules"
+  },
+  "dependencies": {
+    "@fm-apps/db": "*"
+  },
+  "devDependencies": {
+    "@fm-apps/toolkit": "*",
+    "typescript": "^5.3.3"
+  }
+}
